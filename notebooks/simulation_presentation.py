@@ -31,7 +31,7 @@ population = Population(
     },
     species_parameters={
         Prey: {
-            "p_death": 0.5,
+            "p_death": 0.4,
             "p_reproduce": 0.5,
             "p_hunt": 0.5
         },
@@ -46,6 +46,9 @@ for _ in range(150):
     population.natural_selection()
 
 population.plot_history()
+
+# %%
+population.n
 
 
 # %%
