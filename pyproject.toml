@@ -13,6 +13,8 @@ dependencies = [
     "numpy",
     "pandas",
     "matplotlib",
+    "dvc",
+    "dvc-ssh"
 ]
 
 [tool.setuptools.packages.find]
